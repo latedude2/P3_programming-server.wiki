@@ -1,0 +1,1 @@
+In order to display words for the game, a random word generator "[Random Word Generator](https://randomwordgenerator.com/noun.php)" has been used to create a text file filled with a thousand words that can be used to choose 25 words from. The text fileis located at "src/wordList.txt"
